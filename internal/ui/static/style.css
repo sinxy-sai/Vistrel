@@ -1,0 +1,146 @@
+:root {
+  color-scheme: light;
+  --paper:#fbfcf9; --surface:#fff; --ink:#192f2c; --brand:#112f2a; --body:#405350;
+  --sub:#637773; --dim:#728581; --rule:#dce5e0; --soft:#edf4ef; --active:#09654f;
+  --button:#11614d; --link:#115b53; --shadow:0 8px 28px #15382a0a,0 2px 6px #15382a08;
+  font: 15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+:root[data-theme=dark] {
+  color-scheme:dark;
+  --paper:#101f22; --surface:#192d30; --ink:#eff6f4; --brand:#f0f8f4; --body:#cadcda;
+  --sub:#b0c5c3; --dim:#a0b6b4; --rule:#344d4b; --soft:#243b3a; --active:#87dbbd;
+  --button:#19785f; --link:#9de3ce; --shadow:0 7px 25px #0002;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0; min-height:100vh; min-height:100svh; color:var(--ink); background:var(--paper)}
+a,button,input {font:inherit; color:inherit}
+button,a {touch-action:manipulation}
+a {text-decoration:none}
+button {border:0; padding:0; cursor:pointer; background:none}
+button,a,form {transition:color .16s,background-color .16s,border-color .16s,box-shadow .16s}
+:focus-visible {outline:2px solid var(--active); outline-offset:4px}
+svg {width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.75; stroke-linejoin:round; stroke-linecap:round; flex-shrink:0}
+.symbols {position:absolute; width:0; height:0; overflow:hidden}
+#landscape {position:absolute; width:100%; height:min(43svh,460px); bottom:0; left:0; z-index:-1; pointer-events:none}
+header,nav,.plain,.mast,#brand,form,.submit,#explore,#picks,#tabs button,.dialog-head,.origin {display:flex; align-items:center}
+header {justify-content:space-between; padding:23px 3.1vw; font-size:14px; color:var(--body)}
+.plain {gap:7px; min-height:34px; justify-content:center}
+.plain:hover,#picks button:hover,.plain:focus-visible {color:var(--active)}
+header nav {gap:28px}
+#overview {font-size:13px}
+#overview svg {color:var(--active)}
+.repository {gap:3px; font-weight:500}
+.repository svg {width:15px; height:15px}
+#theme,#clear,#dismiss,#shuffle {width:34px; border-radius:50%}
+#theme {border:1px solid var(--rule); background:var(--surface)}
+#theme:hover,#clear:hover,#dismiss:hover,#shuffle:hover {background:var(--soft)}
+main {width:min(690px,92vw);margin:clamp(58px,calc(33svh - 98px),325px) auto 0}
+.mast {flex-direction:column; gap:36px}
+#brand {font:600 88px/.97 Georgia,"Times New Roman",serif; letter-spacing:-.033em; gap:16px; color:var(--brand); padding-right:8px}
+#brand img {width:1.07em}
+.query {width:100%; position:relative; z-index:2}
+form {gap:14px; border:1px solid var(--rule); background:var(--surface); border-radius:40px; padding:8px 9px 8px 24px; box-shadow:var(--shadow)}
+form:focus-within,form:hover {border-color:color-mix(in srgb,var(--active) 45%,var(--rule)); box-shadow:0 6px 28px #26644b17}
+.lens {width:23px; height:23px; color:var(--sub)}
+#q {outline:none; border:0; background:none; padding:0; min-width:0; flex:1; height:45px; line-height:1.5; font-size:18px; caret-color:var(--active)}
+#q::placeholder {color:var(--dim); font-size:16px}
+#clear {color:var(--sub)}
+.submit {width:46px; height:46px; border-radius:50%; background:var(--button); color:white; justify-content:center}
+.submit svg {width:23px; height:23px; stroke-width:2}
+.submit:hover {background:#248367}
+#explore {margin-top:23px; justify-content:center; gap:13px; font-size:13px; color:var(--sub)}
+#picks {gap:9px}
+#picks button {padding:5px 14px; border:1px solid var(--rule); border-radius:20px; color:var(--body); background:color-mix(in srgb,var(--surface) 60%,transparent)}
+#picks button:hover {background:var(--soft); border-color:var(--sub)}
+#shuffle svg {width:16px}
+#suggestions {position:absolute; top:calc(100% + 8px); width:100%; padding:8px; border-radius:22px; background:var(--surface); border:1px solid var(--rule); box-shadow:0 12px 36px #09282318; max-height:40svh; overflow:auto}
+[role=option] {display:flex; align-items:center; gap:15px; padding:10px 14px; cursor:pointer; border-radius:14px; overflow-wrap:anywhere}
+[role=option]:hover,[aria-selected=true] {background:var(--soft); color:var(--active)}
+[role=option] svg {color:var(--sub)}
+/* A narrow reading column keeps long snippets easy to scan. */
+.searching {--left:clamp(214px,18vw,290px); display:flow-root; background:var(--surface)}
+.searching #explore,.searching #landscape,.searching #overview {display:none}
+.searching header {position:absolute; top:0; right:0; padding:31px 3vw}
+.searching main {width:min(690px,calc(100vw - var(--left) - 320px)); margin:24px 0 0 var(--left); padding-bottom:55px}
+.searching #brand {position:absolute; right:calc(100% + 32px); top:8px; font-size:35px; gap:7px; padding-right:0}
+.searching .mast {position:relative}
+.searching form {padding:6px 7px 6px 19px; gap:12px}
+.searching #q {height:38px; font-size:17px}
+.searching .submit {width:38px; height:38px}
+.searching .submit svg,.searching .lens {width:20px; height:20px}
+#tabs {border-bottom:1px solid var(--rule); gap:26px; padding-top:12px}
+#tabs button {gap:7px; font-size:14px; padding:11px 5px; color:var(--sub); border-bottom:2px solid transparent}
+#tabs button[aria-current=true],#tabs button:hover {color:var(--active); border-color:currentColor}
+#tabs button[aria-current=true] {font-weight:600}
+#tabs button svg {width:16px}
+#status {color:var(--sub); font-size:13px; margin:16px 0 26px}
+article {margin-bottom:32px; overflow-wrap:anywhere}
+.origin {gap:9px; font-size:13px; line-height:1.6; color:var(--body)}
+.monogram {font-weight:600; font-size:14px; width:28px; text-align:center; line-height:28px; background:var(--soft); color:var(--active); border-radius:50%; flex:none}
+.address {overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.source {font-size:12px; color:var(--sub); flex:none}
+.source::before {content:"·"; margin-right:9px}
+h2 {font-size:21px; line-height:1.45; margin:5px 0 4px; font-weight:500}
+article h2 {color:var(--link)}
+article a:hover h2 {text-decoration:underline; text-underline-offset:3px}
+article p {font-size:15px; color:var(--body); line-height:1.75; margin:0}
+.feature {border:1px solid var(--rule); padding:19px 22px; border-radius:18px; background:var(--paper)}
+.feature h2 {font-size:24px; font-weight:600; margin:10px 0 6px}
+.feature p {font-size:16px; color:var(--ink)}
+mark {background:none; color:var(--active); font-weight:650}
+#results>p {color:var(--body)}
+#results>button {color:var(--active); font-weight:600}
+#pages {gap:10px; flex-wrap:wrap}
+#pages button {min-width:36px; padding:7px; color:var(--active); border:1px solid var(--rule); border-radius:10px}
+#pages button:hover,#pages button[aria-current] {background:var(--soft)}
+dialog {color:var(--ink); background:var(--surface); width:min(435px,92vw); border-radius:22px; border:1px solid var(--rule); padding:24px 26px; box-shadow:var(--shadow)}
+dialog::backdrop {background:rgba(0,24,20,.3); backdrop-filter:blur(4px)}
+.dialog-head,#tips button,dl {justify-content:space-between}
+.dialog-head h2 {font-weight:600}
+dialog p {color:var(--sub); font-size:14px; line-height:1.75}
+dl {display:grid; grid-template-columns:1fr auto; gap:11px}
+dd {text-align:right; font-weight:600}
+#tips button {display:flex; align-items:center; width:100%; flex-wrap:wrap; font-size:14px; text-align:left; padding:12px 0; border-bottom:1px solid var(--rule)}
+#tips button::after {content:attr(data-example); color:var(--active); background:var(--soft); padding:4px 6px; border-radius:6px; font:13px monospace}
+#tips button:hover {color:var(--active)}
+kbd {border:1px solid var(--rule); border-radius:4px; padding:1px 4px}
+@media(max-width:1020px) {
+  .searching header .repository,.searching #guide span {display:none}
+  .searching header nav {gap:16px}
+  .searching main {width:calc(100vw - var(--left) - 135px)}
+}
+@media(max-width:760px) {
+  header {padding:16px 5vw; font-size:13px}
+  header nav {gap:16px}
+  #guide span {display:none}
+  #overview {font-size:12px}
+  #brand {font-size:min(70px,19vw); gap:11px}
+  .mast {gap:30px}
+  form {padding:7px 8px 7px 17px; gap:9px}
+  #q {font-size:16px; height:40px}
+  .submit {width:40px; height:40px}
+  .lens {width:20px}
+  #explore {gap:5px; margin-top:17px}
+  #picks {gap:6px}
+  #picks button {padding:5px 10px}
+  #explore>span {display:none}
+  .searching header {padding:14px 5vw}
+  .searching main {width:90vw; margin:15px auto}
+  .searching .mast {align-items:start; gap:16px}
+  .searching #brand {position:static; font-size:32px}
+  .searching form {padding-left:14px; gap:8px}
+  #tabs {padding-top:6px}
+  #status {margin-bottom:22px}
+  article {margin-bottom:24px}
+  .feature {padding:16px}
+  article h2 {font-size:19px}
+  #landscape {height:35svh}
+}
+@media(max-width:410px) {#picks button:last-child {display:none}}
+@media(max-height:580px) {
+  body:not(.searching) main {margin-top:4vh}
+  body:not(.searching) #brand {font-size:54px}
+  .mast {gap:18px}
+  #landscape {height:25svh}
+}

@@ -1,0 +1,116 @@
+# kind	url	title	keywords	summary
+knowledge	https://zh.wikipedia.org/wiki/搜索引擎	搜索引擎	search engine 搜索技术 信息检索 搜寻引擎	搜索引擎收集网页、建立索引，再根据查询与文档的相关性为结果排序。网络爬虫沿链接发现网页，倒排索引记录每个词出现在哪些文档中。
+site	https://github.com/	GitHub	开源 代码托管 git 版本控制	托管 Git 仓库、浏览开源项目，与其他开发者协作审查代码和管理问题。
+knowledge	https://zh.wikipedia.org/wiki/黑洞	黑洞	black hole 天文学 宇宙 事件视界 引力	黑洞是引力极强的时空区域，连光也无法从事件视界以内逃出。天文学家通过附近恒星的运动、吸积物质的辐射和引力波来研究它。
+knowledge	https://zh.wikipedia.org/wiki/太阳系	太阳系	solar system 行星 天文 宇宙	太阳系由太阳和受它引力束缚的天体组成。八颗行星从内向外依次是水星、金星、地球、火星、木星、土星、天王星和海王星。
+knowledge	https://zh.wikipedia.org/wiki/太阳	太阳	sun 恒星 天文学 太阳系	太阳是距离地球最近的恒星。核心的核聚变释放能量，阳光为地球上大部分生命提供能量来源。
+knowledge	https://zh.wikipedia.org/wiki/地球	地球	earth 太阳系 行星 地理	地球是太阳系从内向外的第三颗行星，表面大部分被海洋覆盖。自转造成昼夜交替，地轴倾斜与公转使季节更替。
+knowledge	https://zh.wikipedia.org/wiki/月球	月球	moon 月亮 卫星 天文	月球是地球的天然卫星。月相变化来自观察方向与日照方向的变化，月球的引力也是海洋潮汐的重要成因。
+knowledge	https://zh.wikipedia.org/wiki/火星	火星	mars 红色星球 太空探索	火星是太阳系的第四颗行星。表面的铁氧化物使它看起来偏红，极区有冰盖，地表还能看到古老的河道痕迹。
+knowledge	https://zh.wikipedia.org/wiki/银河系	银河系	Milky Way 宇宙 星系 太阳系	银河系是太阳系所在的棒旋星系。夜空中横跨天际的银河，是我们从星系内部向盘面望去看到的密集星光。
+knowledge	https://zh.wikipedia.org/wiki/宇宙	宇宙	universe 天文学 宇宙学 大爆炸	宇宙包含时空、物质和能量。可观测宇宙的范围受光速和宇宙演化历史限制。
+knowledge	https://zh.wikipedia.org/wiki/极光	极光	aurora 北极光 南极光 太阳风	带电粒子沿地球磁场进入高层大气，与原子和分子碰撞后产生极光。不同成分和高度会带来不同的发光颜色。
+knowledge	https://zh.wikipedia.org/wiki/相对论	相对论	relativity 爱因斯坦 物理 时空	狭义相对论研究惯性参考系中的时间和空间。广义相对论把引力描述为物质和能量引起的时空弯曲。
+knowledge	https://zh.wikipedia.org/wiki/量子力学	量子力学	quantum mechanics 物理学 微观 波函数	量子力学是研究微观物理现象的理论框架。它用量子态描述系统，并对测量结果给出概率预测。
+knowledge	https://zh.wikipedia.org/wiki/光合作用	光合作用	photosynthesis 植物 叶绿素 生物学	植物、藻类和一些细菌能把光能转化为化学能。绿色植物利用光能固定二氧化碳，并在分解水的过程中释放氧气。
+knowledge	https://zh.wikipedia.org/wiki/进化	进化	evolution 演化 自然选择 达尔文	生物种群的可遗传特征会随世代更替而改变。自然选择、遗传漂变和基因流动都能影响这种变化。
+knowledge	https://zh.wikipedia.org/wiki/海洋	海洋	ocean 地球 地理 洋流	海洋是地球表面相互连通的咸水水体。洋流在不同纬度之间输送热量，影响沿岸气候和海洋生态。
+knowledge	https://zh.wikipedia.org/wiki/板块构造论	板块构造论	plate tectonics 板块运动 地质 地震	地球的岩石圈分成不断移动的板块。它们在边界会聚、分离或错动，形成山脉、洋脊和断层。
+knowledge	https://zh.wikipedia.org/wiki/水循环	水循环	water cycle 自然地理 降水	水通过蒸发、凝结、降水、渗透和径流等过程，在海洋、陆地与大气之间循环。
+knowledge	https://zh.wikipedia.org/wiki/珠穆朗玛峰	珠穆朗玛峰	Mount Everest 喜马拉雅山 世界最高峰 地理	珠穆朗玛峰位于喜马拉雅山脉，地处中国与尼泊尔边界，是世界上海拔最高的山峰。
+knowledge	https://zh.wikipedia.org/wiki/长江	长江	Yangtze River 中国地理 河流	长江发源于青藏高原，向东流入东海。上中下游沿线分布着峡谷、湖群和广阔的冲积平原。
+knowledge	https://zh.wikipedia.org/wiki/圆周率	圆周率	pi π 数学 几何	在欧几里得几何中，任意圆的周长与直径的比值相同，这个常数记作 π，约等于 3.14159。
+knowledge	https://zh.wikipedia.org/wiki/微积分	微积分	calculus 数学 导数 积分	微分研究变化率，积分研究累积量。微积分基本定理揭示了这两种运算之间的联系。
+knowledge	https://zh.wikipedia.org/wiki/概率论	概率论	probability 数学 随机变量 统计	概率论用数学方法描述随机现象，研究事件发生的可能性、随机变量的分布以及大量试验的规律。
+knowledge	https://zh.wikipedia.org/wiki/线性代数	线性代数	linear algebra 矩阵 向量 数学	线性代数研究向量空间与线性映射。矩阵可以表示坐标变换，也是求解线性方程组的重要工具。
+knowledge	https://zh.wikipedia.org/wiki/人工智能	人工智能	AI artificial intelligence 人工智慧 计算机 科技	人工智能研究如何让计算机完成感知、推理、学习和决策等任务。常见应用包括语音识别、机器翻译和图像分类。
+knowledge	https://zh.wikipedia.org/wiki/机器学习	机器学习	machine learning ML 人工智能 算法	机器学习从样本中学习规律，用于预测或决策。监督学习使用带标签的样本，无监督学习则寻找数据本身的结构。
+knowledge	https://zh.wikipedia.org/wiki/深度学习	深度学习	deep learning 人工智能 机器学习 神经网络	深度学习使用多层神经网络逐步提取数据特征，广泛用于图像识别、语音处理和自然语言处理。
+knowledge	https://zh.wikipedia.org/wiki/大型语言模型	大型语言模型	LLM 大语言模型 自然语言处理 人工智能	大型语言模型在大规模文本上学习词元之间的统计关系，可用于生成、改写和归纳文本。生成的内容仍需核对。
+knowledge	https://zh.wikipedia.org/wiki/自然语言处理	自然语言处理	NLP natural language processing 人工智能 语言学	自然语言处理研究计算机如何分析和生成日常语言。分词、自动翻译、文本分类和信息检索都是常见任务。
+knowledge	https://zh.wikipedia.org/wiki/网络爬虫	网络爬虫	web crawler web crawling 蜘蛛 抓取 搜索引擎	网络爬虫从种子网址出发，请求网页并提取新链接。调度器负责去重、控制访问频率和安排再次抓取。
+knowledge	https://zh.wikipedia.org/wiki/倒排索引	倒排索引	inverted index 搜索引擎 全文检索	倒排索引把每个词映射到包含它的文档列表。记录词的位置后，还可以高效查找连续短语。
+knowledge	https://zh.wikipedia.org/wiki/PageRank	PageRank	网页排名 链接分析 Google 搜索引擎	PageRank 利用网页之间的链接估计页面的重要程度。来自高权重页面的链接可以传递更多权重，出链数量也会影响分配。
+knowledge	https://zh.wikipedia.org/wiki/维基百科	维基百科	Wikipedia 百科全书 知识	维基百科是由志愿者共同编写的多语言网络百科全书。许多条目附有参考资料，读者可沿引用继续查证。
+knowledge	https://zh.wikipedia.org/wiki/互联网	互联网	internet 网络 因特网	互联网由大量相互连接的计算机网络组成。它通过一组共同的通信协议，承载万维网、电子邮件等服务。
+knowledge	https://zh.wikipedia.org/wiki/万维网	万维网	World Wide Web WWW 互联网 网页	万维网用网址标识资源，用超链接连接文档。浏览器通过 HTTP 等协议取得并展示网页。
+knowledge	https://zh.wikipedia.org/wiki/域名系统	域名系统	DNS domain name system 网络 互联网	域名系统把易读的域名与地址等记录关联起来。分层的命名结构使不同组织能够分别维护自己的区域。
+knowledge	https://zh.wikipedia.org/wiki/数据库	数据库	database SQL 计算机 数据管理	数据库是按一定结构组织的数据集合。数据库管理系统提供查询、更新、并发控制和持久化等功能。
+knowledge	https://zh.wikipedia.org/wiki/算法	算法	algorithm 计算机 编程 数据结构	算法是把输入转化为所需结果的一组明确步骤。时间复杂度和空间复杂度用于比较算法对资源的需求。
+knowledge	https://zh.wikipedia.org/wiki/计算机科学	计算机科学	computer science 计算机 编程	计算机科学研究信息表示、计算过程和计算系统，涵盖算法、编程语言、操作系统和人工智能等方向。
+knowledge	https://zh.wikipedia.org/wiki/Python	Python	编程语言 程序设计 脚本	Python 是一种强调可读性的通用编程语言，使用缩进表示代码块，常用于自动化、数据分析和网络服务开发。
+knowledge	https://zh.wikipedia.org/wiki/Go	Go 语言	Golang 编程语言 Google 并发	Go 是静态类型的编译型编程语言，提供 goroutine 和通道来组织并发任务，常用于构建网络服务和命令行工具。
+knowledge	https://zh.wikipedia.org/wiki/JavaScript	JavaScript	JS 编程语言 前端 网站开发	JavaScript 是浏览器原生支持的编程语言，也可以在服务器运行。网页可用它响应输入、更新界面和请求数据。
+knowledge	https://zh.wikipedia.org/wiki/C++	C++	cpp 编程语言 程序设计	C++ 支持过程式、面向对象和泛型编程，常用于对运行效率、内存管理有要求的软件系统。
+knowledge	https://zh.wikipedia.org/wiki/Linux	Linux	操作系统 开源 内核	Linux 是开放源代码的操作系统内核。一个完整的 Linux 发行版还会提供系统工具、软件包管理器和应用程序。
+knowledge	https://zh.wikipedia.org/wiki/开源软件	开源软件	open source 开源 软件 许可证	开源软件通过许可证允许使用者查看、修改和再发布源代码。具体权利和义务由各项目所采用的许可证规定。
+knowledge	https://zh.wikipedia.org/wiki/中国历史	中国历史	中国 历史 朝代	中国历史涵盖史前聚落、早期国家、历代王朝以及近现代的社会变迁，可从考古发现和文字记录两条线索了解。
+knowledge	https://zh.wikipedia.org/wiki/长城	长城	万里长城 Great Wall 中国 历史 建筑	长城是中国古代不同时期修建的军事防御体系，包括城墙、关隘、敌台和烽燧等设施。
+knowledge	https://zh.wikipedia.org/wiki/丝绸之路	丝绸之路	Silk Road 历史 贸易 欧亚	丝绸之路连接亚洲、欧洲与非洲的多个贸易网络。随商旅流动的还有工艺、宗教和语言。
+knowledge	https://zh.wikipedia.org/wiki/唐朝	唐朝	唐代 中国历史 长安	唐朝是中国历史上的一个朝代，公元 618 年建立，907 年结束。都城长安曾是重要的国际交流中心。
+knowledge	https://zh.wikipedia.org/wiki/北京故宫	故宫	紫禁城 北京 中国历史 博物馆	北京故宫曾是明清两代的皇家宫殿。建筑群沿中轴线展开，主要分为外朝和内廷两大部分。
+knowledge	https://zh.wikipedia.org/wiki/文艺复兴	文艺复兴	Renaissance 欧洲历史 艺术	文艺复兴从意大利逐渐扩展到欧洲其他地区，古典文献的重新研究推动了艺术、思想和科学的变化。
+knowledge	https://zh.wikipedia.org/wiki/工业革命	工业革命	Industrial Revolution 英国 历史 技术	工业革命率先在英国展开。机械化生产、蒸汽动力和工厂制度逐步改变了制造业、交通和城市生活。
+knowledge	https://zh.wikipedia.org/wiki/李白	李白	诗人 唐诗 中国文学 唐朝	李白是唐代诗人，字太白，号青莲居士。他的诗作常借山川、月色和远游表达丰富的想象和情感。
+knowledge	https://zh.wikipedia.org/wiki/红楼梦	红楼梦	曹雪芹 中国文学 四大名著 小说	《红楼梦》以贾府等家族的兴衰为背景，通过贾宝玉、林黛玉等人的生活描绘人情与社会风貌。
+knowledge	https://zh.wikipedia.org/wiki/印象派	印象派	Impressionism 艺术 绘画 莫奈	印象派兴起于十九世纪法国。画家常用可见的笔触和并置的色彩表现光线与环境的瞬间变化。
+knowledge	https://zh.wikipedia.org/wiki/阿尔伯特·爱因斯坦	阿尔伯特·爱因斯坦	Albert Einstein 爱因斯坦 科学家 物理学	爱因斯坦提出了狭义相对论和广义相对论，也对光电效应的理论解释和布朗运动研究作出重要贡献。
+site	https://www.wikipedia.org/	Wikipedia · 维基百科	百科 知识 中文 Wikipedia	从多语言入口查找百科条目，浏览不同语言版本的知识和参考文献。
+site	https://baike.baidu.com/	百度百科	百科 知识 中文	浏览中文百科词条，查找人物、自然科学、历史与文化资料。
+site	https://www.zgbk.com/	中国大百科全书	百科 知识 中文	按学科查阅中国大百科全书的数字化条目与专题。
+site	https://www.britannica.com/	Encyclopaedia Britannica	大英百科全书 英语 知识	查阅英文百科条目、人物传记、地理与历史专题。
+site	https://www.wikidata.org/	Wikidata	维基数据 知识图谱	浏览和查询以实体、属性与关系组织的开放结构化数据。
+site	https://www.google.com/	Google	谷歌 搜索引擎 网页搜索	访问 Google 搜索主页，查询网页、图片和其他公开信息。
+site	https://www.baidu.com/	百度	Baidu 搜索引擎 中文	百度中文搜索入口，提供网页、新闻、图片等内容检索。
+site	https://www.bing.com/	Bing	必应 微软 搜索引擎	微软的网络搜索入口，支持网页、图片和视频搜索。
+site	https://duckduckgo.com/	DuckDuckGo	隐私 搜索引擎	提供网页检索和隐私工具的搜索网站。
+site	https://www.bilibili.com/	哔哩哔哩	B站 bilibili 视频 动画	浏览动画、知识、音乐、游戏和生活类视频，关注创作者与直播。
+site	https://www.zhihu.com/	知乎	zhihu 问答 中文 社区	阅读和参与各类问题讨论，浏览专栏和经验分享。
+site	https://www.douban.com/	豆瓣	douban 电影 读书 音乐	查找图书、电影和音乐的资料、评分与评论。
+site	https://www.youtube.com/	YouTube	油管 视频 直播	搜索和观看视频，浏览频道、直播与播放列表。
+site	https://www.reddit.com/	Reddit	社区 论坛 讨论	按主题浏览各个兴趣社区的讨论、链接与问答。
+site	https://www.taobao.com/	淘宝	taobao 购物 电商	查找商品和店铺，浏览商品信息与买家评价。
+site	https://www.jd.com/	京东	jd 购物 电商	浏览家电、数码、图书和日用商品，查询订单与售后服务。
+site	https://www.apple.com/	Apple	苹果 iPhone Mac 科技	查看苹果产品、系统更新、购买渠道和技术支持。
+site	https://www.microsoft.com/	Microsoft	微软 Windows Office 科技	访问微软产品、开发者工具、下载和支持服务。
+site	https://openai.com/	OpenAI	人工智能 ChatGPT AI	阅读人工智能研究、模型与产品介绍，访问开发者资源。
+site	https://chatgpt.com/	ChatGPT	OpenAI 人工智能 AI 对话	打开 ChatGPT，围绕问题、文档、代码或创意展开对话。
+site	https://www.deepseek.com/	DeepSeek	深度求索 人工智能 AI 大模型	浏览深度求索的模型和服务入口，访问对话产品与开发文档。
+site	https://huggingface.co/	Hugging Face	机器学习 人工智能 开源 模型 数据集 AI	查找、共享和试用机器学习模型与数据集，阅读工具文档。
+site	https://gitlab.com/	GitLab	Git 代码托管 开发 协作	在项目中管理代码仓库、合并请求、议题与持续集成任务。
+site	https://stackoverflow.com/	Stack Overflow	编程 问答 开发者	搜索软件开发问题与解答，按编程语言和技术标签浏览内容。
+site	https://go.dev/	Go	Golang Go 语言 编程 开发 文档	下载 Go 工具链，学习语言语法，阅读标准库、教程和版本说明。
+site	https://www.python.org/	Python	Python 语言 编程 开发 文档 下载	下载 Python 解释器，阅读语言文档并查找社区与软件包资源。
+site	https://www.typescriptlang.org/	TypeScript	TS 前端 JavaScript 编程 开发	学习 TypeScript 的类型系统，查阅手册，在在线编辑器里试验代码。
+site	https://nodejs.org/	Node.js	Node JavaScript 编程 后端 开发	下载 JavaScript 运行时，查阅服务端开发指南和 API 文档。
+site	https://developer.mozilla.org/	MDN Web Docs	Mozilla 前端 开发 文档 JavaScript CSS HTML	查找网页开发参考资料、浏览器 API、兼容性数据和教程。
+site	https://www.rust-lang.org/	Rust	编程 开发 系统语言	安装 Rust 工具链并查阅语言教程、标准库与包管理工具说明。
+site	https://isocpp.org/	Standard C++	cpp C++ 编程 开发	查找 C++ 标准化工作、社区活动和语言学习资源。
+site	https://www.sqlite.org/	SQLite	数据库 SQL 开源 文档	查阅嵌入式关系数据库的 SQL 语法、接口说明和下载信息。
+site	https://www.postgresql.org/	PostgreSQL	Postgres 数据库 SQL 开源	下载 PostgreSQL 数据库，查阅管理、查询与扩展开发文档。
+site	https://www.kernel.org/	Linux Kernel Archives	Linux 内核 操作系统 开源	访问 Linux 内核源码、发布归档和开发资源。
+site	https://www.nasa.gov/	NASA	美国国家航空航天局 宇宙 天文 太空 太阳系 火星	浏览航天任务、地球观测、太阳系探索和宇宙科学资料。
+site	https://www.esa.int/	ESA	欧洲空间局 航天 天文 宇宙	了解欧洲空间局的科学任务、卫星计划与地球观测项目。
+site	https://www.cas.cn/	中国科学院	中科院 科学 研究	浏览中国科学院研究机构、科研成果、新闻与科普内容。
+site	https://www.cdstm.cn/	中国数字科技馆	科技 科普 科学	浏览线上科技展览、科普视频和面向不同年龄的科学活动。
+site	https://arxiv.org/	arXiv	学术 论文 预印本 数学 物理 计算机	按学科和关键词查找数学、物理、计算机科学等领域的预印本。
+site	https://scholar.google.com/	Google Scholar	谷歌学术 论文 学术搜索	按作者与主题搜索学术论文、图书和引用记录。
+site	https://www.nature.com/	Nature	自然 科学 期刊 学术 论文	浏览研究论文、科学新闻与专题评论。
+site	https://www.khanacademy.org/	Khan Academy	可汗学院 数学 教育 课程	学习数学、科学等学科的课程，通过练习检查掌握程度。
+site	https://ocw.mit.edu/	MIT OpenCourseWare	麻省理工学院 教育 开放课程	浏览麻省理工学院开放课程的讲义、作业和教学视频。
+site	https://www.coursera.org/	Coursera	教育 在线课程 学习	搜索大学和机构提供的主题课程及学习项目。
+site	https://www.tsinghua.edu.cn/	清华大学	Tsinghua 教育 高校	查阅清华大学院系、科研、招生与校园新闻。
+site	https://www.pku.edu.cn/	北京大学	北大 Peking University 教育 高校	查看北京大学的院系设置、人才培养、科研与招生信息。
+site	https://www.dpm.org.cn/	故宫博物院	故宫 北京 文物 博物馆 历史	了解故宫开放和参观安排，在线浏览馆藏、建筑与展览。
+site	https://www.chnmuseum.cn/	中国国家博物馆	国博 博物馆 历史 文物	查询中国国家博物馆展览、馆藏、参观与教育活动。
+site	https://www.gutenberg.org/	Project Gutenberg	古登堡计划 电子书 文学 阅读	按书名、语言和作者浏览公版图书及其他可用电子文本。
+site	https://archive.org/	Internet Archive	互联网档案馆 网页存档 数字图书馆	查阅历史网页快照，浏览数字化图书、音频与影片档案。
+site	https://www.openstreetmap.org/	OpenStreetMap	OSM 地图 地理 开源	浏览社区共同维护的开放地图，查询道路、地点和地理要素。
+site	https://www.amap.com/	高德地图	导航 地图 交通	搜索地点，查询驾车、公交和步行路线。
+site	https://www.12306.cn/	铁路 12306	火车票 高铁 铁路 出行	查询中国铁路列车时刻、余票和客运服务信息。
+knowledge	https://science.nasa.gov/universe/black-holes/	Black Holes · NASA Science	黑洞 天文学 宇宙	从恒星级黑洞到超大质量黑洞，了解天文学家如何探测和研究黑洞。
+knowledge	https://science.nasa.gov/solar-system/	Solar System · NASA Science	太阳系 行星 太空探索	查找太阳、行星、矮行星、小行星和彗星的科学资料。
+knowledge	https://science.nasa.gov/mars/	Mars · NASA Science	火星 探测器 太阳系	探索火星的地貌、大气和探测任务。
+web	https://docs.python.org/zh-cn/3/tutorial/	Python 教程	编程 Python 中文 学习	从解释器、控制流程和数据结构开始学习 Python。
+web	https://go.dev/doc/	Go Documentation	Golang Go 文档 开发	了解 Go 语言的入门教程、模块管理与开发工具。
+web	https://developer.mozilla.org/zh-CN/docs/Web/JavaScript	JavaScript · MDN	JavaScript 教程 前端 开发	阅读 JavaScript 编程指南、语言参考和示例。

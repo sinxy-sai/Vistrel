@@ -1,0 +1,16 @@
+# Science, reference, and programming. One public URL per line.
+https://science.nasa.gov/universe/black-holes/
+https://science.nasa.gov/solar-system/
+https://science.nasa.gov/mars/
+https://www.nasa.gov/
+https://www.cas.cn/
+https://www.cdstm.cn/
+https://www.dpm.org.cn/
+https://www.zgbk.com/
+https://baike.baidu.com/item/搜索引擎
+https://docs.python.org/zh-cn/3/tutorial/
+https://www.python.org/
+https://developer.mozilla.org/zh-CN/docs/Web/JavaScript
+https://www.britannica.com/science/black-hole
+https://www.postgresql.org/
+https://www.kernel.org/

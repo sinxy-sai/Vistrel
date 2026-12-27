@@ -1,0 +1,7 @@
+# Small bounded crawl of official documentation and an encyclopedia article
+https://go.dev/
+https://go.dev/doc/
+https://www.python.org/
+https://www.sqlite.org/index.html
+https://en.wikipedia.org/wiki/Search_engine
+https://zh.wikipedia.org/wiki/搜索引擎

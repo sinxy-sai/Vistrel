@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Vistrel 搜索</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+  <script src="/landscape.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.35"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m2.5 7.1 9.5-5 9.5 5-9.5 5zM2.5 12l9.5 5 9.5-5m-19 5 9.5 5 9.5-5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14a9.2 9.2 0 0 1-11-11 9.3 9.3 0 1 0 11 11Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="swap" viewBox="0 0 24 24"><path d="M20.5 10a8.5 8.5 0 0 0-15-3l-2 3m0-6v6h6m-6 4a8.5 8.5 0 0 0 15 3l2-3m0 6v-6h-6"/></symbol>
+    <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="m16.2 7.8-2.4 6-6 2.4 2.4-6z"/></symbol>
+  </svg>
+  <canvas id="landscape" aria-hidden="true"></canvas>
+  <header>
+    <button id="overview" class="plain"><svg><use href="#stack"/></svg><span id="count">索引概览</span></button>
+    <nav aria-label="工具">
+      <button class="plain" id="guide" aria-label="搜索指南"><svg><use href="#book"/></svg><span>搜索指南</span></button>
+      <a class="plain repository" href="https://github.com/sinxy-sai/Vistrel" target="_blank" rel="noopener">GitHub<svg><use href="#external"/></svg></a>
+      <button class="plain" id="theme" aria-label="切换深色模式"><svg><use href="#moon"/></svg></button>
+    </nav>
+  </header>
+  <main>
+    <div class="mast">
+      <a href="/" id="brand" aria-label="Vistrel 首页"><img src="/icon.svg" alt="">Vistrel</a>
+      <div class="query">
+        <form role="search" action="/search" autocomplete="off">
+          <svg class="lens"><use href="#search"/></svg>
+          <input name="q" id="q" role="combobox" aria-label="搜索" aria-controls="suggestions" aria-autocomplete="list" aria-expanded="false" placeholder="搜索百科知识或网站" maxlength="160" enterkeyhint="search" required>
+          <button type="button" class="plain" id="clear" aria-label="清空" hidden><svg><use href="#close"/></svg></button>
+          <button class="submit" aria-label="搜索"><svg><use href="#right"/></svg></button>
+        </form>
+        <div id="suggestions" role="listbox" hidden></div>
+      </div>
+    </div>
+    <div id="explore">
+      <span>试试搜索</span><div id="picks"></div>
+      <button id="shuffle" class="plain" title="换一组" aria-label="换一组"><svg><use href="#swap"/></svg></button>
+    </div>
+    <section id="listing" aria-label="搜索结果" hidden>
+      <nav id="tabs" aria-label="结果类型">
+        <button data-kind="all"><svg><use href="#search"/></svg>全部</button>
+        <button data-kind="knowledge"><svg><use href="#book"/></svg>百科</button>
+        <button data-kind="site"><svg><use href="#globe"/></svg>网站</button>
+      </nav>
+      <div id="status" role="status"></div>
+      <div id="results"></div>
+      <nav id="pages" aria-label="翻页"></nav>
+    </section>
+  </main>
+  <dialog id="panel" aria-labelledby="panelTitle">
+    <div class="dialog-head"><h2 id="panelTitle"></h2><button id="dismiss" class="plain" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+    <div id="info" hidden>
+      <p>Vistrel 检索本机保存的网页、导入的文档和内置目录。搜索词只发送到当前服务。</p>
+      <dl id="metrics"></dl>
+      <p>目录条目使用预写简介。爬虫成功收录后，页面标题和摘要会更新为网站内容。</p>
+    </div>
+    <div id="tips" hidden>
+      <p>点击例子即可搜索。多个关键词之间用空格隔开，结果会同时包含这些词。</p>
+      <button data-example="黑洞">查找百科知识</button>
+      <button data-example="GitHub 官网">查找网站入口</button>
+      <button data-example="site:wikipedia.org 宇宙">限定网站</button>
+      <button data-example='"machine learning"'>匹配连续短语</button>
+      <button data-example="太阳系 -火星">排除关键词</button>
+      <p>按 <kbd>/</kbd> 聚焦搜索框，使用方向键选择建议，按 <kbd>Enter</kbd> 搜索。</p>
+    </div>
+  </dialog>
+</body>
+</html>

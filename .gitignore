@@ -1,0 +1,15 @@
+/data/
+/bin/
+/.cache/
+*.db
+*.db-*
+*.sqlite*
+*.exe
+*.test
+/vistrel
+coverage.*
+.DS_Store
+.env*
+.idea/
+.vscode/
+node_modules/
