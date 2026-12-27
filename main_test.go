@@ -47,6 +47,25 @@ func TestCatalogAndAPI(t *testing.T) {
 			t.Error(path)
 		}
 	}
+	for _, path := range []string{"/", "/search"} {
+		html := get(path, 200)
+		for _, asset := range []string{"/favicon.svg", "/favicon.ico", "/Vistrel-Wordmark.svg"} {
+			if !strings.Contains(html, asset) {
+				t.Errorf("%s missing %s", path, asset)
+			}
+		}
+	}
+	for _, path := range []string{"/Vistrel-Wordmark.svg", "/Vistrel-Wordmark-dark.svg", "/favicon.svg"} {
+		if !strings.HasPrefix(get(path, 200), "<svg") {
+			t.Errorf("%s is not an SVG", path)
+		}
+	}
+	if !strings.HasPrefix(get("/favicon.ico", 200), "\x00\x00\x01\x00") {
+		t.Error("invalid ICO header")
+	}
+	if get("/icon.svg", 200) != get("/favicon.svg", 200) {
+		t.Error("legacy icon does not match current favicon")
+	}
 	for _, path := range []string{"/api/search", "/api/search?q=ok&page=0", "/api/search?q=x&size=50", "/api/search?q=test&kind=bad"} {
 		get(path, 400)
 	}

@@ -2,6 +2,8 @@
 
 程序只需单个 SQLite 文件。网络抓取和全文检索分开运行，爬虫停机后查询仍然可用。
 
+链接分析和锚文本索引的设计参考了 [Brin 与 Page 的早期 Google 论文](https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/)。抓取、索引和查询三个阶段可对照 [Google 公开的搜索流程](https://developers.google.com/search/docs/fundamentals/how-search-works)阅读。下文的排名权重与实现细节均来自 Vistrel。
+
 ## 持久队列与网页库
 
 [抓取协调器](../internal/crawl/crawl.go)把规范化、去重、排序后的种子集合与跨站选项一起计算成批次标识。`frontier` 以批次和网址为联合主键，保留最浅发现深度、下次访问时间、状态、失败次数、错误与 HTTP 验证器。

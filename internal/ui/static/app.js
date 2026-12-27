@@ -33,6 +33,7 @@ async function get(path, signal) {
 
 function setTheme(mode) {
   document.documentElement.dataset.theme = mode;
+  $('#brand img').src = mode === 'dark' ? '/Vistrel-Wordmark-dark.svg' : '/Vistrel-Wordmark.svg';
   $('#theme use').setAttribute('href', mode === 'dark' ? '#sun' : '#moon');
   $('#theme').setAttribute('aria-label', mode === 'dark' ? '切换浅色模式' : '切换深色模式');
   window.dispatchEvent(new Event('paintscene'));

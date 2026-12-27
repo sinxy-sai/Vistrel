@@ -1,13 +1,13 @@
 :root {
   color-scheme: light;
-  --paper:#fbfcf9; --surface:#fff; --ink:#192f2c; --brand:#112f2a; --body:#405350;
+  --paper:#fbfcf9; --surface:#fff; --ink:#192f2c; --body:#405350;
   --sub:#637773; --dim:#728581; --rule:#dce5e0; --soft:#edf4ef; --active:#09654f;
   --button:#11614d; --link:#115b53; --shadow:0 8px 28px #15382a0a,0 2px 6px #15382a08;
   font: 15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
 }
 :root[data-theme=dark] {
   color-scheme:dark;
-  --paper:#101f22; --surface:#192d30; --ink:#eff6f4; --brand:#f0f8f4; --body:#cadcda;
+  --paper:#101f22; --surface:#192d30; --ink:#eff6f4; --body:#cadcda;
   --sub:#b0c5c3; --dim:#a0b6b4; --rule:#344d4b; --soft:#243b3a; --active:#87dbbd;
   --button:#19785f; --link:#9de3ce; --shadow:0 7px 25px #0002;
 }
@@ -35,10 +35,10 @@ header nav {gap:28px}
 #theme,#clear,#dismiss,#shuffle {width:34px; border-radius:50%}
 #theme {border:1px solid var(--rule); background:var(--surface)}
 #theme:hover,#clear:hover,#dismiss:hover,#shuffle:hover {background:var(--soft)}
-main {width:min(690px,92vw);margin:clamp(58px,calc(33svh - 98px),325px) auto 0}
-.mast {flex-direction:column; gap:36px}
-#brand {font:600 88px/.97 Georgia,"Times New Roman",serif; letter-spacing:-.033em; gap:16px; color:var(--brand); padding-right:8px}
-#brand img {width:1.07em}
+main {width:min(690px,92vw);margin:clamp(48px,calc(33svh - 113px),310px) auto 0}
+.mast {flex-direction:column; gap:30px}
+#brand {width:min(360px,70vw)}
+#brand img {display:block; width:100%; height:auto}
 .query {width:100%; position:relative; z-index:2}
 form {gap:14px; border:1px solid var(--rule); background:var(--surface); border-radius:40px; padding:8px 9px 8px 24px; box-shadow:var(--shadow)}
 form:focus-within,form:hover {border-color:color-mix(in srgb,var(--active) 45%,var(--rule)); box-shadow:0 6px 28px #26644b17}
@@ -63,7 +63,7 @@ form:focus-within,form:hover {border-color:color-mix(in srgb,var(--active) 45%,v
 .searching #explore,.searching #landscape,.searching #overview {display:none}
 .searching header {position:absolute; top:0; right:0; padding:31px 3vw}
 .searching main {width:min(690px,calc(100vw - var(--left) - 320px)); margin:24px 0 0 var(--left); padding-bottom:55px}
-.searching #brand {position:absolute; right:calc(100% + 32px); top:8px; font-size:35px; gap:7px; padding-right:0}
+.searching #brand {position:absolute; right:calc(100% + 32px); top:50%; transform:translateY(-50%); width:148px}
 .searching .mast {position:relative}
 .searching form {padding:6px 7px 6px 19px; gap:12px}
 .searching #q {height:38px; font-size:17px}
@@ -115,8 +115,7 @@ kbd {border:1px solid var(--rule); border-radius:4px; padding:1px 4px}
   header nav {gap:16px}
   #guide span {display:none}
   #overview {font-size:12px}
-  #brand {font-size:min(70px,19vw); gap:11px}
-  .mast {gap:30px}
+  #brand {width:min(300px,70vw)}
   form {padding:7px 8px 7px 17px; gap:9px}
   #q {font-size:16px; height:40px}
   .submit {width:40px; height:40px}
@@ -128,7 +127,7 @@ kbd {border:1px solid var(--rule); border-radius:4px; padding:1px 4px}
   .searching header {padding:14px 5vw}
   .searching main {width:90vw; margin:15px auto}
   .searching .mast {align-items:start; gap:16px}
-  .searching #brand {position:static; font-size:32px}
+  .searching #brand {position:static; transform:none; width:120px}
   .searching form {padding-left:14px; gap:8px}
   #tabs {padding-top:6px}
   #status {margin-bottom:22px}
@@ -140,7 +139,7 @@ kbd {border:1px solid var(--rule); border-radius:4px; padding:1px 4px}
 @media(max-width:410px) {#picks button:last-child {display:none}}
 @media(max-height:580px) {
   body:not(.searching) main {margin-top:4vh}
-  body:not(.searching) #brand {font-size:54px}
+  body:not(.searching) #brand {width:min(215px,60vw)}
   .mast {gap:18px}
   #landscape {height:25svh}
 }

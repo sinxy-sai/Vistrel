@@ -26,7 +26,18 @@ func integer(r *http.Request, name string, def int) int {
 
 func Handler(s *index.Store) http.Handler {
 	mux := http.NewServeMux()
-	for path, file := range map[string]string{"/{$}": "index.html", "/search": "index.html", "/app.js": "app.js", "/landscape.js": "landscape.js", "/style.css": "style.css", "/icon.svg": "icon.svg"} {
+	for path, file := range map[string]string{
+		"/{$}":                       "index.html",
+		"/search":                    "index.html",
+		"/app.js":                    "app.js",
+		"/landscape.js":              "landscape.js",
+		"/style.css":                 "style.css",
+		"/icon.svg":                  "favicon.svg", // Keep the original icon URL for bookmarks.
+		"/favicon.svg":               "favicon.svg",
+		"/favicon.ico":               "favicon.ico",
+		"/Vistrel-Wordmark.svg":      "Vistrel-Wordmark.svg",
+		"/Vistrel-Wordmark-dark.svg": "Vistrel-Wordmark-dark.svg",
+	} {
 		mux.HandleFunc("GET "+path, func(w http.ResponseWriter, r *http.Request) { http.ServeFileFS(w, r, assets, "static/"+file) })
 	}
 	api := func(path string, fn func(context.Context, *http.Request) (any, error)) {
